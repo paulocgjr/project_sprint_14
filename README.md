@@ -6,7 +6,7 @@ Projeto do bootcamp de Cientista de Dados da TripleTen.
 
 Desenvolver um sistema para filtrar e categorizar resenhas de filmes: treinar um modelo para detectar automaticamente resenhas negativas, classificando as resenhas do IMDB como positivas ou negativas, com F1 de pelo menos 0,85.
 
-Dados: `imdb_reviews.tsv` (texto da resenha e polaridade).
+Dados: `imdb_reviews.tsv` (texto da resenha e polaridade) — disponível no repositório como `imdb_reviews.tsv.gz` (compactado; descompacte antes de usar ou leia direto com `pd.read_csv('imdb_reviews.tsv.gz', sep='\t')`).
 
 ## O que foi feito
 
